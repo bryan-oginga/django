@@ -89,6 +89,13 @@ not trigger the ``pre_delete`` or ``post_delete`` signals.
 Minor features
 --------------
 
+:mod:`django.shortcuts`
+~~~~~~~~~~~~~~~~~~~~~~~
+
+* Added :func:`django.shortcuts.make_toast` which returns ``'toast'``.
+
+
+
 :mod:`django.contrib.admin`
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
